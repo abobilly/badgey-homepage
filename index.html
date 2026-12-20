@@ -46,23 +46,6 @@
       transform: scale(0.95);
     }
 
-    .download {
-      display: inline-flex;
-      align-items: center;
-      gap: 7px;
-      border: 1px solid #d9dce1;
-      margin-top: 8px;
-      min-height: 44px;
-      padding: 0 14px;
-      border-radius: 999px;
-      font-size: .9rem;
-      font-weight: 600;
-    }
-
-    .logo-container:hover .download, .logo-container:focus-visible .download {
-      background: #f5f5f7;
-    }
-
     a:focus-visible { outline: 3px solid #794661; outline-offset: 4px; }
 
     .buttons {
@@ -123,12 +106,6 @@
 <body>
   <a class="logo-container" id="logoContainer" href="https://bar.badgey.org/schedule.pdf" aria-label="Download study schedule PDF">
     <canvas id="spudzCanvas" width="180" height="180" aria-hidden="true"></canvas>
-    <span class="download">
-      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-        <path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/>
-      </svg>
-      Download schedule PDF
-    </span>
   </a>
 
   <div class="buttons">
